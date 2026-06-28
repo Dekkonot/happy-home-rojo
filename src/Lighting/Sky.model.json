@@ -1,0 +1,11 @@
+{
+  "className": "Sky",
+  "properties": {
+    "SkyboxDn": "http://www.roblox.com/asset/?version=1&id=1010389",
+    "SkyboxUp": "http://www.roblox.com/asset/?version=1&id=1010390",
+    "SkyboxLf": "http://www.roblox.com/asset/?version=1&id=1010387",
+    "SkyboxRt": "http://www.roblox.com/asset/?version=1&id=1010385",
+    "SkyboxBk": "http://www.roblox.com/asset/?version=1&id=1010388",
+    "SkyboxFt": "http://www.roblox.com/asset/?version=1&id=1010386"
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "className": "SpawnLocation",
+  "children": [
+    {
+      "name": "Decal",
+      "className": "Decal",
+      "properties": {
+        "Rotation": {
+          "Float32": 0.0
+        },
+        "TextureContent": "rbxasset://Textures/SpawnLocation.png",
+        "Face": "Top"
+      }
+    },
+    {
+      "name": "Weld",
+      "className": "Weld",
+      "properties": {
+        "C0": [
+          0.0,
+          -0.6000000238418579,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -1.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        "C1": [
+          5.999999523162842,
+          0.19999992847442627,
+          105.0,
+          -1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -1.0,
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "attributes": {
+        "Rojo_Target_Part0": "46d3e1bf53b4e7e50a523dff000003bc",
+        "Rojo_Target_Part1": "46d3e1bf53b4e7e50a523dff000003dc"
+      }
+    }
+  ],
+  "properties": {
+    "FrontSurface": "Weld",
+    "Size": [
+      6.0,
+      1.2000000476837158,
+      6.0
+    ],
+    "LeftSurface": "Weld",
+    "CFrame": [
+      5.999999523162842,
+      1.0,
+      105.0,
+      -1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      -1.0
+    ],
+    "RightSurface": "Weld",
+    "BottomSurface": "Weld",
+    "Anchored": true,
+    "BackSurface": "Weld",
+    "TopSurface": "Smooth"
+  },
+  "attributes": {
+    "Rojo_Id": "46d3e1bf53b4e7e50a523dff000003bc"
+  }
+}

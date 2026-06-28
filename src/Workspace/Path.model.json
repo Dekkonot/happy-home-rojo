@@ -1,0 +1,530 @@
+{
+  "className": "Model",
+  "children": [
+    {
+      "name": "Smooth Block Model",
+      "className": "Part",
+      "properties": {
+        "Anchored": true,
+        "CFrame": [
+          119.0,
+          0.6000000238418579,
+          92.0,
+          -1.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "Color": {
+          "Color3uint8": [
+            109,
+            110,
+            108
+          ]
+        },
+        "FormFactor": "Plate",
+        "Locked": true,
+        "Size": [
+          66.0,
+          0.4000000059604645,
+          6.0
+        ]
+      },
+      "attributes": {
+        "Rojo_Id": "46d3e1bf53b4e7e50a523dff00000636"
+      }
+    },
+    {
+      "name": "Smooth Block Model",
+      "className": "Part",
+      "properties": {
+        "Anchored": true,
+        "CFrame": [
+          67.0,
+          0.6000000238418579,
+          91.0,
+          -1.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "Color": {
+          "Color3uint8": [
+            109,
+            110,
+            108
+          ]
+        },
+        "FormFactor": "Plate",
+        "Locked": true,
+        "Size": [
+          38.0,
+          0.4000000059604645,
+          6.0
+        ]
+      },
+      "attributes": {
+        "Rojo_Id": "46d3e1bf53b4e7e50a523dff00000637"
+      }
+    },
+    {
+      "name": "Smooth Block Model",
+      "className": "Part",
+      "properties": {
+        "Anchored": true,
+        "CFrame": [
+          38.5,
+          0.6000000238418579,
+          90.0,
+          -1.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "Color": {
+          "Color3uint8": [
+            109,
+            110,
+            108
+          ]
+        },
+        "FormFactor": "Plate",
+        "Locked": true,
+        "Size": [
+          19.0,
+          0.4000000059604645,
+          6.0
+        ]
+      },
+      "attributes": {
+        "Rojo_Id": "46d3e1bf53b4e7e50a523dff00000638"
+      }
+    },
+    {
+      "name": "Smooth Block Model",
+      "className": "Part",
+      "properties": {
+        "Anchored": true,
+        "CFrame": [
+          26.0,
+          0.6000000238418579,
+          89.0,
+          -1.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "Color": {
+          "Color3uint8": [
+            109,
+            110,
+            108
+          ]
+        },
+        "FormFactor": "Plate",
+        "Locked": true,
+        "Size": [
+          6.0,
+          0.4000000059604645,
+          6.0
+        ]
+      },
+      "attributes": {
+        "Rojo_Id": "46d3e1bf53b4e7e50a523dff00000639"
+      }
+    },
+    {
+      "name": "Smooth Block Model",
+      "className": "Part",
+      "properties": {
+        "Anchored": true,
+        "CFrame": [
+          21.5,
+          0.6000000238418579,
+          88.0,
+          -1.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "Color": {
+          "Color3uint8": [
+            109,
+            110,
+            108
+          ]
+        },
+        "FormFactor": "Plate",
+        "Locked": true,
+        "Size": [
+          3.0,
+          0.4000000059604645,
+          6.0
+        ]
+      },
+      "attributes": {
+        "Rojo_Id": "46d3e1bf53b4e7e50a523dff0000063a"
+      }
+    },
+    {
+      "name": "Smooth Block Model",
+      "className": "Part",
+      "properties": {
+        "Anchored": true,
+        "CFrame": [
+          17.0,
+          0.6000000238418579,
+          87.0,
+          -1.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "Color": {
+          "Color3uint8": [
+            109,
+            110,
+            108
+          ]
+        },
+        "FormFactor": "Plate",
+        "Locked": true,
+        "Size": [
+          6.0,
+          0.4000000059604645,
+          6.0
+        ]
+      },
+      "attributes": {
+        "Rojo_Id": "46d3e1bf53b4e7e50a523dff0000063b"
+      }
+    },
+    {
+      "name": "Smooth Block Model",
+      "className": "Part",
+      "properties": {
+        "Anchored": true,
+        "CFrame": [
+          16.0,
+          0.6000000238418579,
+          81.0,
+          -1.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "Color": {
+          "Color3uint8": [
+            109,
+            110,
+            108
+          ]
+        },
+        "FormFactor": "Plate",
+        "Locked": true,
+        "Size": [
+          6.0,
+          0.4000000059604645,
+          6.0
+        ]
+      },
+      "attributes": {
+        "Rojo_Id": "46d3e1bf53b4e7e50a523dff0000063c"
+      }
+    },
+    {
+      "name": "Smooth Block Model",
+      "className": "Part",
+      "properties": {
+        "Anchored": true,
+        "CFrame": [
+          15.0,
+          0.6000000238418579,
+          74.5,
+          -1.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "Color": {
+          "Color3uint8": [
+            109,
+            110,
+            108
+          ]
+        },
+        "FormFactor": "Plate",
+        "Locked": true,
+        "Size": [
+          6.0,
+          0.4000000059604645,
+          7.0
+        ]
+      },
+      "attributes": {
+        "Rojo_Id": "46d3e1bf53b4e7e50a523dff0000063d"
+      }
+    },
+    {
+      "name": "Smooth Block Model",
+      "className": "Part",
+      "properties": {
+        "Anchored": true,
+        "CFrame": [
+          14.0,
+          0.6000000238418579,
+          66.0,
+          -1.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "Color": {
+          "Color3uint8": [
+            109,
+            110,
+            108
+          ]
+        },
+        "FormFactor": "Plate",
+        "Locked": true,
+        "Size": [
+          6.0,
+          0.4000000059604645,
+          10.0
+        ]
+      },
+      "attributes": {
+        "Rojo_Id": "46d3e1bf53b4e7e50a523dff0000063e"
+      }
+    },
+    {
+      "name": "Smooth Block Model",
+      "className": "Part",
+      "properties": {
+        "Anchored": true,
+        "CFrame": [
+          13.0,
+          0.6000000238418579,
+          54.0,
+          -1.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "Color": {
+          "Color3uint8": [
+            109,
+            110,
+            108
+          ]
+        },
+        "FormFactor": "Plate",
+        "Locked": true,
+        "Size": [
+          6.0,
+          0.4000000059604645,
+          14.0
+        ]
+      },
+      "attributes": {
+        "Rojo_Id": "46d3e1bf53b4e7e50a523dff0000063f"
+      }
+    },
+    {
+      "name": "Smooth Block Model",
+      "className": "Part",
+      "properties": {
+        "Anchored": true,
+        "CFrame": [
+          12.0,
+          0.6000000238418579,
+          38.5,
+          -1.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "Color": {
+          "Color3uint8": [
+            109,
+            110,
+            108
+          ]
+        },
+        "FormFactor": "Plate",
+        "Locked": true,
+        "Size": [
+          6.0,
+          0.4000000059604645,
+          17.0
+        ]
+      },
+      "attributes": {
+        "Rojo_Id": "46d3e1bf53b4e7e50a523dff00000640"
+      }
+    },
+    {
+      "name": "Smooth Block Model",
+      "className": "Part",
+      "properties": {
+        "Anchored": true,
+        "CFrame": [
+          11.0,
+          0.6000000238418579,
+          15.0,
+          -1.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "Color": {
+          "Color3uint8": [
+            109,
+            110,
+            108
+          ]
+        },
+        "FormFactor": "Plate",
+        "Locked": true,
+        "Size": [
+          6.0,
+          0.4000000059604645,
+          30.0
+        ]
+      },
+      "attributes": {
+        "Rojo_Id": "46d3e1bf53b4e7e50a523dff00000641"
+      }
+    },
+    {
+      "name": "Smooth Block Model",
+      "className": "Part",
+      "properties": {
+        "Anchored": true,
+        "CFrame": [
+          204.0,
+          0.6000000238418579,
+          93.0,
+          -1.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "Color": {
+          "Color3uint8": [
+            109,
+            110,
+            108
+          ]
+        },
+        "FormFactor": "Plate",
+        "Locked": true,
+        "Size": [
+          104.0,
+          0.4000000059604645,
+          6.0
+        ]
+      },
+      "attributes": {
+        "Rojo_Id": "46d3e1bf53b4e7e50a523dff00000642"
+      }
+    }
+  ],
+  "properties": {
+    "WorldPivotData": {
+      "OptionalCFrame": {
+        "position": [
+          132.0,
+          0.6,
+          48.0
+        ],
+        "orientation": [
+          [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        ]
+      }
+    }
+  },
+  "attributes": {
+    "Rojo_Target_PrimaryPart": "46d3e1bf53b4e7e50a523dff00000642"
+  }
+}

@@ -3,9 +3,86 @@
   "tree": {
     "$className": "DataModel",
     "Lighting": {
+      "$properties": {
+        "Ambient": [
+          0.5215686559677124,
+          0.5215686559677124,
+          0.5215686559677124
+        ],
+        "FogColor": [
+          0.7529412508010864,
+          0.7529412508010864,
+          0.7529412508010864
+        ],
+        "OutdoorAmbient": [
+          0.501960813999176,
+          0.501960813999176,
+          0.501960813999176
+        ]
+      },
       "$path": "src/Lighting"
     },
     "Workspace": {
+      "$properties": {
+        "DistributedGameTime": 58.63333639129996,
+        "EnableSLIMAvatars": {
+          "Enum": 0
+        },
+        "ImprovedAnimationConstraint": {
+          "Enum": 0
+        },
+        "ImprovedPhysicsReplication": {
+          "Enum": 0
+        },
+        "LayeredClothingCacheOptimizations": {
+          "Enum": 0
+        },
+        "MeshStreamingAndImprovedLods": {
+          "Enum": 0
+        },
+        "NextGenerationReplication": {
+          "Enum": 0
+        },
+        "PlayerScriptsUseInputActionSystem": {
+          "Enum": 0
+        },
+        "UseFixedSimulation": {
+          "Enum": 0
+        },
+        "ValidateEnabledProximityPrompt": {
+          "Enum": 0
+        },
+        "WorldPivotData": {
+          "OptionalCFrame": {
+            "position": [
+              0.0,
+              0.0000030994415,
+              0.0
+            ],
+            "orientation": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ]
+          }
+        }
+      },
+      "$attributes": {
+        "Rojo_Target_CurrentCamera": "46d3e1bf53b4e7e50a523dff000003dd",
+        "Rojo_Target_PrimaryPart": "46d3e1bf53b4e7e50a523dff000003dc"
+      },
       "$path": "src/Workspace"
     }
   }
