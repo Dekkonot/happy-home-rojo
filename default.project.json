@@ -1,0 +1,12 @@
+{
+  "name": "happy-home",
+  "tree": {
+    "$className": "DataModel",
+    "Lighting": {
+      "$path": "src/Lighting"
+    },
+    "Workspace": {
+      "$path": "src/Workspace"
+    }
+  }
+}
